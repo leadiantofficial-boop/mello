@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>POINTMOX — Identity for Lawyers</title>
+  <meta name="description" content="POINTMOX — Brand identities, logos and website makeovers for lawyers. Bold. Minimal. Persuasive." />
+  <!-- EDIT THESE URLS: paste your own images here -->
+  <script>
+    window.POINTMOX = {
+      profileImg: "b74f5db6-18f0-418f-96ba-896bae5a5d8f.png",
+      turnaroundImg: "993b96c5-d7f5-4d7f-9d00-79d04c8a1fda.png",
+      workImgs: 
+       ["774fbc1a-4004-4400-a5c0-925c5a84c762.png ",
+        "f90c12c2-b37e-4b37-9a5d-11a5d28143dc.png",
+        "73549e6f-a279-4a27-a2ce-0a2c245ac090.png"
+      ]
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigi0e924b5d-7e16-47e1-8cc7-f0cc684a1cf5.pngn>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#ffffff; --surface:#fbfbfb; --text:#0b0b0b; --muted:#666; --accent:#c8102e; --glass:rgba(11,11,11,0.04); --max:1100px; --pad:28px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:var(--max);margin:0 auto;padding:var(--pad)}
+
+    /* header */
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo-mark{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7b0b12);display:grid;place-items:center;color:white;font-weight:800}
+    nav{display:flex;gap:14px;align-items:center}
+    .btn{padding:10px 14px;border-radius:10px;font-weight:700}
+    .btn-ghost{background:transparent;border:1px solid var(--glass)}
+    .btn-accent{background:var(--accent);color:white}
+    .small{font-size:13px;color:var(--muted)}
+
+    /* full-bleed section bands */
+    .band{width:100%;padding:44px 0}
+    .band-inner{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+    .band.light{background:linear-gradient(180deg,var(--bg),#fcfcfc)}
+    .band.surf{background:var(--surface)}
+
+    /* hero */
+    .hero{display:grid;grid-template-columns:1fr;gap:22px;align-items:center}
+    .hero .headline{font-size:30px;margin:0;line-height:1.03}
+    .hero .lead{color:var(--muted);max-width:720px}
+    .hero-visual{border-radius:14px;overflow:hidden;border:1px solid var(--glass);background:white;padding:18px;display:flex;gap:12px;align-items:center}
+    .profile{width:92px;height:92px;border-radius:12px;flex-shrink:0;object-fit:cover}
+    .turnaround{display:flex;align-items:center;gap:12px}
+    .turnaround img{width:64px;height:64px;border-radius:10px;object-fit:cover;display:block}
+
+    /* work grid */
+    .grid{display:grid;grid-template-columns:1fr;gap:18px}
+    .card{background:white;border-radius:12px;padding:14px;border:1px solid var(--glass);display:flex;gap:12px;align-items:center}
+    .card-thumb{width:96px;height:64px;border-radius:8px;flex-shrink:0;object-fit:cover}
+    .card h3{margin:0;font-size:15px}
+    .card p{margin:6px 0 0 0;color:var(--muted);font-size:13px}
+
+    /* approach list */
+    .steps{display:flex;flex-direction:column;gap:14px}
+    .step{display:flex;gap:12px;align-items:flex-start}
+    .dot{min-width:36px;height:36px;border-radius:9px;background:var(--accent);color:white;display:grid;place-items:center;font-weight:800}
+
+    /* contact */
+    .contact-card{background:linear-gradient(180deg,#fff,#fcfcfc);padding:18px;border-radius:12px;border:1px solid var(--glass);display:flex;gap:12px;align-items:flex-start}
+    .contact-card form{display:flex;flex-direction:column;gap:10px;width:100%}
+    input,textarea{padding:12px;border-radius:8px;border:1px solid var(--glass);font-size:14px}
+    textarea{min-height:110px}
+
+    footer{padding:26px 0;color:var(--muted);font-size:13px}
+
+    /* simple animations (lightweight & clear) */
+    .reveal{opacity:0;transform:translateY(8px);transition:all 520ms cubic-bezier(.2,.9,.2,1)}
+    .reveal.visible{opacity:1;transform:none}
+    .fade{transition:opacity 420ms ease-in-out}
+    .card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(11,11,11,0.06)}
+
+    /* section separators + distinct feeling */
+    .section-title{display:flex;align-items:center;gap:12px}
+    .section-title .rule{flex:1;height:1px;background:var(--glass)}
+
+    /* responsive */
+    @media(min-width:720px){
+      .hero{grid-template-columns:1fr 360px}
+      .grid{grid-template-columns:repeat(3,1fr)}
+    }
+    @media(min-width:1000px){.container{padding:36px}}
+  </style>
+</head>
+<body>
+
+  <!-- HERO (full-bleed feel) -->
+  <section class="band light" aria-label="hero">
+    <div class="band-inner">
+      <div class="container">
+        <header style="display:flex;align-items:center;justify-content:space-between">
+          <div class="brand">
+            <div class="logo-mark">PM</div>
+            <div>
+              <div style="font-weight:800">POINTMOX</div>
+              <div class="small">Identity for lawyers · brand + sites</div>
+            </div>
+          </div>
+          <nav>
+            <a class="small" href="#work">Work</a>
+            <a class="small" href="#approach">Approach</a>
+            <a class="small" href="#contact">Contact</a>
+            <a class="btn btn-accent" href="#contact">Get a quote</a>
+          </nav>
+        </header>
+
+        <div class="hero" style="margin-top:18px">
+          <div>
+            <div class="eyebrow small" style="font-weight:700;color:var(--muted)">Design that persuades</div>
+            <h1 class="headline reveal">I design identities that make legal firms feel inevitable.</h1>
+            <p class="lead reveal">POINTMOX builds logos, brand systems and websites — both full builds and fast makeovers. We also deliver free mockups so you can see the result before you buy.</p>
+            <div style="display:flex;gap:12px;margin-top:14px" class="reveal">
+              <a class="btn btn-accent" href="#contact">Book an audit</a>
+              <a class="btn btn-ghost" href="#work">See case studies</a>
+            </div>
+
+            <div style="display:flex;gap:10px;margin-top:16px" class="reveal">
+              <div class="turnaround">
+                <img id="turnImg" src="" alt="Turnaround example" />
+                <div style="display:flex;flex-direction:column">
+                  <div style="font-weight:700">Turnaround</div>
+                  <div class="small muted" id="turnText">3–7 days typical — fast mockups included</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" aria-hidden="true">
+            <img id="profileImg" class="profile" src="" alt="Mello profile" />
+            <div style="flex:1">
+              <div style="font-weight:800">Mello Ntombela</div>
+              <div class="small muted">Designer · Brand strategist for lawyers</div>
+              <div style="margin-top:8px;color:var(--muted);font-size:13px">Web makeovers · Full sites · Brand identities · Free mockups</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK (clear new band) -->
+  <section class="band surf" id="work" aria-label="selected work">
+    <div class="band-inner">
+      <div class="container">
+        <div class="section-title" style="margin-bottom:12px">
+          <h2 style="margin:0">Selected work</h2>
+          <div class="rule" aria-hidden="true"></div>
+        </div>
+        <p class="small muted">Logos, full brand systems and website makeovers for legal professionals — each delivered with a free mockup before final approval.</p>
+
+        <div class="grid" style="margin-top:18px">
+          <article class="card reveal">
+            <img class="card-thumb" src="" alt="The Verdict Co. logo preview" />
+            <div>
+              <h3>The Verdict Co.</h3>
+              <p>Minimal monogram with a balanced scale motif. Use: letterhead, signage & website header.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <img class="card-thumb" src="" alt="Crown & Reed logo preview" />
+            <div>
+              <h3>Crown & Reed</h3>
+              <p>Heraldic-inspired crest simplified for modern digital use. Use: website & social assets.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <img class="card-thumb" src="" alt="Lawsmiths logo preview" />
+            <div>
+              <h3>Lawsmiths</h3>
+              <p>Sharp, geometric mark for a boutique litigation firm. Use: contracts, invoices, profile photos.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROACH (fresh band) -->
+  <section class="band light" id="approach" aria-label="approach">
+    <div class="band-inner">
+      <div class="container">
+        <div class="section-title" style="margin-bottom:12px">
+          <h2 style="margin:0">Approach</h2>
+          <div class="rule"></div>
+        </div>
+        <p class="small muted">Three clear principles that guide every project.</p>
+
+        <div class="steps" style="margin-top:12px">
+          <div class="step reveal">
+            <div class="dot">1</div>
+            <div>
+              <strong>Strategy first.</strong>
+              <div class="small muted">We treat the brand like a case: audience, position, and courtroom perception inform the visual direction.</div>
+            </div>
+          </div>
+
+          <div class="step reveal">
+            <div class="dot">2</div>
+            <div>
+              <strong>Symbolism over decoration.</strong>
+              <div class="small muted">Every shape and stroke has purpose. Subtle symbolism beats noisy detail.</div>
+            </div>
+          </div>
+
+          <div class="step reveal">
+            <div class="dot">3</div>
+            <div>
+              <strong>Deliverables that hold up.</strong>
+              <div class="small muted">Logo, brand system and a simple site — or a full rebuild. Free mockups, clear files, and fast turnarounds.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT (distinct band) -->
+  <section class="band surf" id="contact" aria-label="contact">
+    <div class="band-inner">
+      <div class="container">
+        <div class="section-title" style="margin-bottom:12px">
+          <h2 style="margin:0">Contact</h2>
+          <div class="rule"></div>
+        </div>
+        <p class="small muted">If your brand doesn't inspire trust, it's costing you cases. Let's fix it — with free mockups and a clear plan.</p>
+
+        <div class="contact-card reveal" style="margin-top:12px">
+          <div style="min-width:120px">
+            <div style="font-weight:800;font-size:22px">Let's talk</div>
+            <div class="small muted" style="margin-top:6px">Audit · Logo · Site</div>
+          </div>
+
+          <form action="mailto:hello@pointmox.com" method="post" enctype="text/plain">
+            <input name="name" placeholder="Your name" required />
+            <input name="email" placeholder="Email address" required />
+            <input name="firm" placeholder="Firm name (optional)" />
+            <textarea name="brief" placeholder="Short brief — what you need, timeline" required></textarea>
+            <div style="display:flex;gap:8px;justify-content:flex-end">
+              <button class="btn btn-ghost" type="reset">Reset</button>
+              <button class="btn btn-accent" type="submit">Send</button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div class="small">© POINTMOX — Design for Lawyers</div>
+      <div class="small">Built for clarity · Free mockups included</div>
+    </div>
+  </footer>
+
+  <script>
+    // lightweight reveal on scroll
+    const obs = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting) e.target.classList.add('visible');
+      });
+    },{threshold:0.08});
+    document.querySelectorAll('.reveal').forEach(n=>obs.observe(n));
+
+    // smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        const id = a.getAttribute('href');
+        if(!id || id==="#") return;
+        const el = document.querySelector(id);
+        if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth',block:'start'});} 
+      });
+    });
+
+    // inject images from POINTMOX object (simple and clear)
+    (function(){
+      try{
+        const p = window.POINTMOX || {};
+        const profile = document.getElementById('profileImg');
+        const turn = document.getElementById('turnImg');
+        const thumbs = Array.from(document.querySelectorAll('.card-thumb'));
+
+        if(profile && p.profileImg) profile.src = p.profileImg;
+        if(turn && p.turnaroundImg) turn.src = p.turnaroundImg;
+
+        if(thumbs.length && Array.isArray(p.workImgs)){
+          thumbs.forEach((t,i)=>{ t.src = p.workImgs[i] || p.workImgs[0]; });
+        }
+      }catch(e){console.warn('image inject failed',e)}
+    })();
+  </script>
+</body>
+</html>
